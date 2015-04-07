@@ -1,5 +1,3 @@
-#Getting Started
-
 Kurze Erklärung wie man das Projekt in Eclipse importiert
 
 1. Workspace wählen
