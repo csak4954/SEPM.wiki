@@ -6,5 +6,4 @@ Kurze Erklärung wie man das Projekt in Eclipse importiert
 4. Select root Directory: Verzeichnis in dem sich der Projektordner befindet (../SEPM/src)
 5. Haken setzen (bei "los")
 6. Finish
-7. Run -> Gradle Build (lädt die Dependencies runter)
-8. Run -> Spring Boot App
+7. Maven Build starten (über Eclipse oder mit der Shell im Projektordner "mvn test" ausführen)
